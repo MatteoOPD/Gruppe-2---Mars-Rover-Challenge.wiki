@@ -4,5 +4,6 @@ Welcome to the Gruppe-2---Mars-Rover-Challenge wiki!
 ## Resourcen zur Software
 * Drehzahlregler Beispiel https://rn-wissen.de/wiki/index.php/Regelungstechnik#Beispiel:_Drehzahlregelung
 * I2C Tutorials: http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_I2C.html
+* https://www.instructables.com/id/Raspberry-Pi-I2C-Python/ 
 * PID https://github.com/m-lundberg/simple-pid
 * https://gpiozero.readthedocs.io/en/stable/index.html Easy GPIO Wrapper
