@@ -8,3 +8,4 @@ Welcome to the Gruppe-2---Mars-Rover-Challenge wiki!
 * PID https://github.com/m-lundberg/simple-pid
 * https://gpiozero.readthedocs.io/en/stable/index.html Easy GPIO Wrapper
 * https://www.boecker-systemelektronik.de/Seite-/-Kategorie-1/Roboter-programmieren-mit-Arduino-Teil-5-Gerade-Fahrt-Boegen-Drehungen (Auflösung/Geschwindigkeitsmessung)
+* https://tutorials-raspberrypi.com/measuring-rotation-and-acceleration-raspberry-pi/
