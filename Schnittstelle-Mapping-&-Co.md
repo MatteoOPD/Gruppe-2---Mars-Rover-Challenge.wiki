@@ -8,9 +8,9 @@ Alle Felder 20 cm um einen Roboter werden als status "frei" markiert, es sei den
 
 x, y , Objekttyp, sicherheit
 
-x, y in cm
-typ: 0: unbekannt, 1: frei, 2: Hindernis, 3: anderer Bot, 5: POI
-sicherheit: Anzahl der gemeldeten Messungen
+* x, y in cm
+* typ: 0: unbekannt, 1: frei, 2: Hindernis, 3: anderer Bot, 5: POI
+* sicherheit: Anzahl der gemeldeten Messungen
 
 # Lokale Koordinatensystem
 
@@ -26,11 +26,11 @@ Jeder Bot sendet alle 1 s eine Liste an den Server:
 
 x, y, bot Status, Objekttyp, Abstand, Winkel,
 
-x,y: Bot-Mittelpunkt in Global-Koordinaten
-Bot-Status: siehe State Liste
-Objekttyp
-Abstand in cm, in ein 10 cm Raster aufgelöst. Bezugspunkt ist Bot-Mittelpunkt.
-Winkel in Grad: -90, -45, 0, 45, 90. In Globalkoordinaten ist 0° eine Koordinate ohne x-Anteil
+* x,y: Bot-Mittelpunkt in Global-Koordinaten
+* Bot-Status: siehe State Liste
+* Objekttyp
+* Abstand in cm, in ein 10 cm Raster aufgelöst. Bezugspunkt ist Bot-Mittelpunkt.
+* Winkel in Grad: -90, -45, 0, 45, 90. In Globalkoordinaten ist 0° eine Koordinate ohne x-Anteil
 
 ##
 Die aktuelle Karte wird als Liste zur verfügung gestellt. Bitte auch nur alle 1 s abrufen. Format: siehe oben.
